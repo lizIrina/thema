@@ -13,7 +13,7 @@ const List<Color> _colorThemes = [
 
 class AppTheme1 {
   final int selectedColor;
-  AppTheme({this.selectedColor = 0})
+  AppTheme1({this.selectedColor = 0})
     : assert(
         selectedColor >= 0 && selectedColor <= _colorThemes.length - 1,
         'Seleccionar colores entre 0 y ${_colorThemes.length - 1}',
